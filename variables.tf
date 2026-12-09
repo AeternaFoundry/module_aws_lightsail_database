@@ -29,16 +29,16 @@ EOT
     master_password              = string
     master_username              = string
     relational_database_name     = string
-    skip_final_snapshot          = optional(bool)
-    region                       = optional(string)
-    publicly_accessible          = optional(bool)
-    preferred_maintenance_window = optional(string)
+    apply_immediately            = optional(bool)
+    availability_zone            = optional(string)
     backup_retention_enabled     = optional(bool)
     final_snapshot_name          = optional(string)
-    tags                         = optional(map(string))
-    availability_zone            = optional(string)
-    apply_immediately            = optional(bool)
     preferred_backup_window      = optional(string)
+    preferred_maintenance_window = optional(string)
+    publicly_accessible          = optional(bool)
+    region                       = optional(string)
+    skip_final_snapshot          = optional(bool)
+    tags                         = optional(map(string))
     tags_all                     = optional(map(string))
   }))
   validation {
